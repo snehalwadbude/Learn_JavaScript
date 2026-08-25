@@ -47,4 +47,28 @@ let myObj = {
 // }
 
 
+// ++++++++++++++++++++ 
+
+// stack (primitive ---copy is changes) , heap (non-primitive)
+
+let myYoutubeName = "spw"
+let anotherName =myYoutubeName 
+anotherName = "chaiaurcode"
+
+console.log(anotherName)
+console.log(myYoutubeName)
+
+// ye below object is non primitive so this will go in heap and original object will change
+let user ={
+    email : "user@gmail.com",
+    upi :"userybl"
+}
+let user2 = user
+
+user2.email="snehal.ybl"  // we can access by using dot (.) in the objects
+console.log(user.email)
+console.log(user2.email)
+
+
+
 
